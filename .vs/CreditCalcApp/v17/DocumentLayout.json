@@ -1,0 +1,257 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\CreditCalcApp\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{AC47901D-6D02-476E-8FAD-85AA41988CFA}|CreditCalcApp\\CreditCalcApp\\CreditCalcApp.csproj|c:\\creditcalcapp\\creditcalcapp\\creditcalcapp\\credittypesinfopage.xaml.cs||{8B382828-6202-11D1-8870-0000F87579D2}|",
+      "RelativeMoniker": "D:0:0:{AC47901D-6D02-476E-8FAD-85AA41988CFA}|CreditCalcApp\\CreditCalcApp\\CreditCalcApp.csproj|solutionrelative:creditcalcapp\\creditcalcapp\\credittypesinfopage.xaml.cs||{8B382828-6202-11D1-8870-0000F87579D2}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AC47901D-6D02-476E-8FAD-85AA41988CFA}|CreditCalcApp\\CreditCalcApp\\CreditCalcApp.csproj|c:\\creditcalcapp\\creditcalcapp\\creditcalcapp\\creditcalculatorpage.xaml.cs||{8B382828-6202-11D1-8870-0000F87579D2}|",
+      "RelativeMoniker": "D:0:0:{AC47901D-6D02-476E-8FAD-85AA41988CFA}|CreditCalcApp\\CreditCalcApp\\CreditCalcApp.csproj|solutionrelative:creditcalcapp\\creditcalcapp\\creditcalculatorpage.xaml.cs||{8B382828-6202-11D1-8870-0000F87579D2}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AC47901D-6D02-476E-8FAD-85AA41988CFA}|CreditCalcApp\\CreditCalcApp\\CreditCalcApp.csproj|c:\\creditcalcapp\\creditcalcapp\\creditcalcapp\\welcomepage.xaml.cs||{8B382828-6202-11D1-8870-0000F87579D2}|",
+      "RelativeMoniker": "D:0:0:{AC47901D-6D02-476E-8FAD-85AA41988CFA}|CreditCalcApp\\CreditCalcApp\\CreditCalcApp.csproj|solutionrelative:creditcalcapp\\creditcalcapp\\welcomepage.xaml.cs||{8B382828-6202-11D1-8870-0000F87579D2}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AC47901D-6D02-476E-8FAD-85AA41988CFA}|CreditCalcApp\\CreditCalcApp\\CreditCalcApp.csproj|c:\\creditcalcapp\\creditcalcapp\\creditcalcapp\\welcomepage.xaml||{2974C621-7033-421A-B08A-11D27B021D1B}",
+      "RelativeMoniker": "D:0:0:{AC47901D-6D02-476E-8FAD-85AA41988CFA}|CreditCalcApp\\CreditCalcApp\\CreditCalcApp.csproj|solutionrelative:creditcalcapp\\creditcalcapp\\welcomepage.xaml||{2974C621-7033-421A-B08A-11D27B021D1B}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AC47901D-6D02-476E-8FAD-85AA41988CFA}|CreditCalcApp\\CreditCalcApp\\CreditCalcApp.csproj|c:\\creditcalcapp\\creditcalcapp\\creditcalcapp\\mystyles.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{AC47901D-6D02-476E-8FAD-85AA41988CFA}|CreditCalcApp\\CreditCalcApp\\CreditCalcApp.csproj|solutionrelative:creditcalcapp\\creditcalcapp\\mystyles.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AC47901D-6D02-476E-8FAD-85AA41988CFA}|CreditCalcApp\\CreditCalcApp\\CreditCalcApp.csproj|c:\\creditcalcapp\\creditcalcapp\\creditcalcapp\\mainpage.xaml.cs||{8B382828-6202-11D1-8870-0000F87579D2}|",
+      "RelativeMoniker": "D:0:0:{AC47901D-6D02-476E-8FAD-85AA41988CFA}|CreditCalcApp\\CreditCalcApp\\CreditCalcApp.csproj|solutionrelative:creditcalcapp\\creditcalcapp\\mainpage.xaml.cs||{8B382828-6202-11D1-8870-0000F87579D2}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AC47901D-6D02-476E-8FAD-85AA41988CFA}|CreditCalcApp\\CreditCalcApp\\CreditCalcApp.csproj|c:\\creditcalcapp\\creditcalcapp\\creditcalcapp\\mainpage.xaml||{2974C621-7033-421A-B08A-11D27B021D1B}",
+      "RelativeMoniker": "D:0:0:{AC47901D-6D02-476E-8FAD-85AA41988CFA}|CreditCalcApp\\CreditCalcApp\\CreditCalcApp.csproj|solutionrelative:creditcalcapp\\creditcalcapp\\mainpage.xaml||{2974C621-7033-421A-B08A-11D27B021D1B}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AC47901D-6D02-476E-8FAD-85AA41988CFA}|CreditCalcApp\\CreditCalcApp\\CreditCalcApp.csproj|c:\\creditcalcapp\\creditcalcapp\\creditcalcapp\\currencyratespage.xaml.cs||{8B382828-6202-11D1-8870-0000F87579D2}|",
+      "RelativeMoniker": "D:0:0:{AC47901D-6D02-476E-8FAD-85AA41988CFA}|CreditCalcApp\\CreditCalcApp\\CreditCalcApp.csproj|solutionrelative:creditcalcapp\\creditcalcapp\\currencyratespage.xaml.cs||{8B382828-6202-11D1-8870-0000F87579D2}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AC47901D-6D02-476E-8FAD-85AA41988CFA}|CreditCalcApp\\CreditCalcApp\\CreditCalcApp.csproj|c:\\creditcalcapp\\creditcalcapp\\creditcalcapp\\currencyratespage.xaml||{2974C621-7033-421A-B08A-11D27B021D1B}",
+      "RelativeMoniker": "D:0:0:{AC47901D-6D02-476E-8FAD-85AA41988CFA}|CreditCalcApp\\CreditCalcApp\\CreditCalcApp.csproj|solutionrelative:creditcalcapp\\creditcalcapp\\currencyratespage.xaml||{2974C621-7033-421A-B08A-11D27B021D1B}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AC47901D-6D02-476E-8FAD-85AA41988CFA}|CreditCalcApp\\CreditCalcApp\\CreditCalcApp.csproj|c:\\creditcalcapp\\creditcalcapp\\creditcalcapp\\credittypesinfopage.xaml||{2974C621-7033-421A-B08A-11D27B021D1B}",
+      "RelativeMoniker": "D:0:0:{AC47901D-6D02-476E-8FAD-85AA41988CFA}|CreditCalcApp\\CreditCalcApp\\CreditCalcApp.csproj|solutionrelative:creditcalcapp\\creditcalcapp\\credittypesinfopage.xaml||{2974C621-7033-421A-B08A-11D27B021D1B}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AC47901D-6D02-476E-8FAD-85AA41988CFA}|CreditCalcApp\\CreditCalcApp\\CreditCalcApp.csproj|c:\\creditcalcapp\\creditcalcapp\\creditcalcapp\\creditcalculatorpage.xaml||{2974C621-7033-421A-B08A-11D27B021D1B}",
+      "RelativeMoniker": "D:0:0:{AC47901D-6D02-476E-8FAD-85AA41988CFA}|CreditCalcApp\\CreditCalcApp\\CreditCalcApp.csproj|solutionrelative:creditcalcapp\\creditcalcapp\\creditcalculatorpage.xaml||{2974C621-7033-421A-B08A-11D27B021D1B}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AC47901D-6D02-476E-8FAD-85AA41988CFA}|CreditCalcApp\\CreditCalcApp\\CreditCalcApp.csproj|c:\\creditcalcapp\\creditcalcapp\\creditcalcapp\\app.xaml.cs||{8B382828-6202-11D1-8870-0000F87579D2}|",
+      "RelativeMoniker": "D:0:0:{AC47901D-6D02-476E-8FAD-85AA41988CFA}|CreditCalcApp\\CreditCalcApp\\CreditCalcApp.csproj|solutionrelative:creditcalcapp\\creditcalcapp\\app.xaml.cs||{8B382828-6202-11D1-8870-0000F87579D2}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AC47901D-6D02-476E-8FAD-85AA41988CFA}|CreditCalcApp\\CreditCalcApp\\CreditCalcApp.csproj|c:\\creditcalcapp\\creditcalcapp\\creditcalcapp\\app.xaml||{2974C621-7033-421A-B08A-11D27B021D1B}",
+      "RelativeMoniker": "D:0:0:{AC47901D-6D02-476E-8FAD-85AA41988CFA}|CreditCalcApp\\CreditCalcApp\\CreditCalcApp.csproj|solutionrelative:creditcalcapp\\creditcalcapp\\app.xaml||{2974C621-7033-421A-B08A-11D27B021D1B}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 9,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "MainPage.xaml",
+              "DocumentMoniker": "C:\\CreditCalcApp\\CreditCalcApp\\CreditCalcApp\\MainPage.xaml",
+              "RelativeDocumentMoniker": "CreditCalcApp\\CreditCalcApp\\MainPage.xaml",
+              "ToolTip": "C:\\CreditCalcApp\\CreditCalcApp\\CreditCalcApp\\MainPage.xaml",
+              "RelativeToolTip": "CreditCalcApp\\CreditCalcApp\\MainPage.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-06-18T05:58:40.74Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "MainPage.xaml.cs",
+              "DocumentMoniker": "C:\\CreditCalcApp\\CreditCalcApp\\CreditCalcApp\\MainPage.xaml.cs",
+              "RelativeDocumentMoniker": "CreditCalcApp\\CreditCalcApp\\MainPage.xaml.cs",
+              "ToolTip": "C:\\CreditCalcApp\\CreditCalcApp\\CreditCalcApp\\MainPage.xaml.cs",
+              "RelativeToolTip": "CreditCalcApp\\CreditCalcApp\\MainPage.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-18T06:03:47.442Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "mystyles.css",
+              "DocumentMoniker": "C:\\CreditCalcApp\\CreditCalcApp\\CreditCalcApp\\mystyles.css",
+              "RelativeDocumentMoniker": "CreditCalcApp\\CreditCalcApp\\mystyles.css",
+              "ToolTip": "C:\\CreditCalcApp\\CreditCalcApp\\CreditCalcApp\\mystyles.css",
+              "RelativeToolTip": "CreditCalcApp\\CreditCalcApp\\mystyles.css",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2026-06-18T05:58:55.336Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "WelcomePage.xaml",
+              "DocumentMoniker": "C:\\CreditCalcApp\\CreditCalcApp\\CreditCalcApp\\WelcomePage.xaml",
+              "RelativeDocumentMoniker": "CreditCalcApp\\CreditCalcApp\\WelcomePage.xaml",
+              "ToolTip": "C:\\CreditCalcApp\\CreditCalcApp\\CreditCalcApp\\WelcomePage.xaml",
+              "RelativeToolTip": "CreditCalcApp\\CreditCalcApp\\WelcomePage.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-06-18T05:59:52.642Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "WelcomePage.xaml.cs",
+              "DocumentMoniker": "C:\\CreditCalcApp\\CreditCalcApp\\CreditCalcApp\\WelcomePage.xaml.cs",
+              "RelativeDocumentMoniker": "CreditCalcApp\\CreditCalcApp\\WelcomePage.xaml.cs",
+              "ToolTip": "C:\\CreditCalcApp\\CreditCalcApp\\CreditCalcApp\\WelcomePage.xaml.cs",
+              "RelativeToolTip": "CreditCalcApp\\CreditCalcApp\\WelcomePage.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-18T06:01:12.449Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "CreditTypesInfoPage.xaml.cs",
+              "DocumentMoniker": "C:\\CreditCalcApp\\CreditCalcApp\\CreditCalcApp\\CreditTypesInfoPage.xaml.cs",
+              "RelativeDocumentMoniker": "CreditCalcApp\\CreditCalcApp\\CreditTypesInfoPage.xaml.cs",
+              "ToolTip": "C:\\CreditCalcApp\\CreditCalcApp\\CreditCalcApp\\CreditTypesInfoPage.xaml.cs",
+              "RelativeToolTip": "CreditCalcApp\\CreditCalcApp\\CreditTypesInfoPage.xaml.cs",
+              "ViewState": "AgIAADoAAAAAAAAAAAAAADUAAAB6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-19T04:22:03.12Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "CurrencyRatesPage.xaml.cs",
+              "DocumentMoniker": "C:\\CreditCalcApp\\CreditCalcApp\\CreditCalcApp\\CurrencyRatesPage.xaml.cs",
+              "RelativeDocumentMoniker": "CreditCalcApp\\CreditCalcApp\\CurrencyRatesPage.xaml.cs",
+              "ToolTip": "C:\\CreditCalcApp\\CreditCalcApp\\CreditCalcApp\\CurrencyRatesPage.xaml.cs",
+              "RelativeToolTip": "CreditCalcApp\\CreditCalcApp\\CurrencyRatesPage.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-18T06:04:17.425Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "CreditCalculatorPage.xaml.cs",
+              "DocumentMoniker": "C:\\CreditCalcApp\\CreditCalcApp\\CreditCalcApp\\CreditCalculatorPage.xaml.cs",
+              "RelativeDocumentMoniker": "CreditCalcApp\\CreditCalcApp\\CreditCalculatorPage.xaml.cs",
+              "ToolTip": "C:\\CreditCalcApp\\CreditCalcApp\\CreditCalcApp\\CreditCalculatorPage.xaml.cs",
+              "RelativeToolTip": "CreditCalcApp\\CreditCalcApp\\CreditCalculatorPage.xaml.cs",
+              "ViewState": "AgIAAFcAAAAAAAAAAAAowC0AAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-18T06:04:24.177Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "CurrencyRatesPage.xaml",
+              "DocumentMoniker": "C:\\CreditCalcApp\\CreditCalcApp\\CreditCalcApp\\CurrencyRatesPage.xaml",
+              "RelativeDocumentMoniker": "CreditCalcApp\\CreditCalcApp\\CurrencyRatesPage.xaml",
+              "ToolTip": "C:\\CreditCalcApp\\CreditCalcApp\\CreditCalcApp\\CurrencyRatesPage.xaml",
+              "RelativeToolTip": "CreditCalcApp\\CreditCalcApp\\CurrencyRatesPage.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAA3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-06-18T05:58:00.614Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "CreditTypesInfoPage.xaml",
+              "DocumentMoniker": "C:\\CreditCalcApp\\CreditCalcApp\\CreditCalcApp\\CreditTypesInfoPage.xaml",
+              "RelativeDocumentMoniker": "CreditCalcApp\\CreditCalcApp\\CreditTypesInfoPage.xaml",
+              "ToolTip": "C:\\CreditCalcApp\\CreditCalcApp\\CreditCalcApp\\CreditTypesInfoPage.xaml",
+              "RelativeToolTip": "CreditCalcApp\\CreditCalcApp\\CreditTypesInfoPage.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB0AAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-06-19T04:20:23.347Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "CreditCalculatorPage.xaml",
+              "DocumentMoniker": "C:\\CreditCalcApp\\CreditCalcApp\\CreditCalcApp\\CreditCalculatorPage.xaml",
+              "RelativeDocumentMoniker": "CreditCalcApp\\CreditCalcApp\\CreditCalculatorPage.xaml",
+              "ToolTip": "C:\\CreditCalcApp\\CreditCalcApp\\CreditCalcApp\\CreditCalculatorPage.xaml",
+              "RelativeToolTip": "CreditCalcApp\\CreditCalcApp\\CreditCalculatorPage.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACgAAABgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-06-18T05:54:36.009Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "App.xaml.cs",
+              "DocumentMoniker": "C:\\CreditCalcApp\\CreditCalcApp\\CreditCalcApp\\App.xaml.cs",
+              "RelativeDocumentMoniker": "CreditCalcApp\\CreditCalcApp\\App.xaml.cs",
+              "ToolTip": "C:\\CreditCalcApp\\CreditCalcApp\\CreditCalcApp\\App.xaml.cs",
+              "RelativeToolTip": "CreditCalcApp\\CreditCalcApp\\App.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-19T04:55:38.846Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "App.xaml",
+              "DocumentMoniker": "C:\\CreditCalcApp\\CreditCalcApp\\CreditCalcApp\\App.xaml",
+              "RelativeDocumentMoniker": "CreditCalcApp\\CreditCalcApp\\App.xaml",
+              "ToolTip": "C:\\CreditCalcApp\\CreditCalcApp\\CreditCalcApp\\App.xaml",
+              "RelativeToolTip": "CreditCalcApp\\CreditCalcApp\\App.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-06-18T05:54:25.935Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

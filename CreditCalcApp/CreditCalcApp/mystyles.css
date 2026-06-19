@@ -1,0 +1,67 @@
+^contentpage {
+    background-color: #F7F4F6;
+}
+
+label {
+    color: #2D2D2D;
+    font-size: 14;
+}
+
+entry, picker {
+    font-size: 14;
+}
+
+frame {
+    background-color: white;
+    border-color: #F0C9D6;
+}
+
+button {
+    border-width: 0;
+    font-size: 14;
+}
+
+.title {
+    font-size: 22;
+    font-style: bold;
+    color: #2D2D2D;
+    text-align: center;
+}
+
+.section-title {
+    font-style: bold;
+    color: #2D2D2D;
+}
+
+.centered {
+    text-align: center;
+}
+
+.currency-code {
+    font-style: bold;
+    width: 60;
+}
+
+.accent, .btn-coral {
+    background-color: #E63977;
+    color: white;
+    font-style: bold;
+    text-align: center;
+}
+
+.picker-accent {
+    background-color: #FCE4EC;
+    color: #E63977;
+}
+
+.error {
+    color: #D9534F;
+    font-size: 13;
+    text-align: center;
+}
+
+.result-box {
+    background-color: #FCE4EC;
+    color: #2D2D2D;
+    font-size: 14;
+}

@@ -1,0 +1,35 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36518.9 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CreditCalcApp.Android", "CreditCalcApp\CreditCalcApp.Android\CreditCalcApp.Android.csproj", "{628010C3-1093-40C5-8D07-8A3DA3F38851}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CreditCalcApp", "CreditCalcApp\CreditCalcApp\CreditCalcApp.csproj", "{AC47901D-6D02-476E-8FAD-85AA41988CFA}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{628010C3-1093-40C5-8D07-8A3DA3F38851}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{628010C3-1093-40C5-8D07-8A3DA3F38851}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{628010C3-1093-40C5-8D07-8A3DA3F38851}.Debug|Any CPU.Deploy.0 = Debug|Any CPU
+		{628010C3-1093-40C5-8D07-8A3DA3F38851}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{628010C3-1093-40C5-8D07-8A3DA3F38851}.Release|Any CPU.Build.0 = Release|Any CPU
+		{628010C3-1093-40C5-8D07-8A3DA3F38851}.Release|Any CPU.Deploy.0 = Release|Any CPU
+		{AC47901D-6D02-476E-8FAD-85AA41988CFA}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{AC47901D-6D02-476E-8FAD-85AA41988CFA}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{AC47901D-6D02-476E-8FAD-85AA41988CFA}.Debug|Any CPU.Deploy.0 = Debug|Any CPU
+		{AC47901D-6D02-476E-8FAD-85AA41988CFA}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{AC47901D-6D02-476E-8FAD-85AA41988CFA}.Release|Any CPU.Build.0 = Release|Any CPU
+		{AC47901D-6D02-476E-8FAD-85AA41988CFA}.Release|Any CPU.Deploy.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {54D06A9B-DD7A-48D4-8441-8AE69EA27D95}
+	EndGlobalSection
+EndGlobal

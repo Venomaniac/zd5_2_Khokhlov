@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://xamarin.com/schemas/2014/forms"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="CreditCalcApp.CreditTypesInfoPage"
+             Title="Виды кредита">
+    <ContentPage.Resources>
+        <StyleSheet Source="/mystyles.css" />
+    </ContentPage.Resources>
+    <ScrollView>
+        <StackLayout Padding="20" Spacing="15">
+            <Label Text="Виды кредита" StyleClass="title" />
+            <Frame CornerRadius="8" HasShadow="False" Padding="15">
+                <StackLayout Spacing="10">
+                    <Label Text="Выберите вид платежа:" />
+                    <Picker x:Name="CreditTypePicker" StyleClass="picker-accent">
+                        <Picker.Items>
+                            <x:String>Аннуитетный</x:String>
+                            <x:String>Дифференцированный</x:String>
+                            <x:String>Шаровый платеж</x:String>
+                        </Picker.Items>
+                    </Picker>
+                    <Label Text="Максимальная ставка по программе:" />
+                    <Slider x:Name="MaxRateSlider" MinimumTrackColor="#E63977" MaximumTrackColor="#F0C9D6" ThumbColor="#E63977" />
+                    <Label x:Name="MaxRateLabel" StyleClass="centered" />
+                    <Button Text="Показать информацию" StyleClass="btn-coral" Clicked="OnShowInfoClicked" />
+                </StackLayout>
+            </Frame>
+            <Frame CornerRadius="8" HasShadow="False" Padding="15">
+                <Label x:Name="ResultLabel" StyleClass="result-box" IsVisible="False" />
+            </Frame>
+        </StackLayout>
+    </ScrollView>
+</ContentPage>

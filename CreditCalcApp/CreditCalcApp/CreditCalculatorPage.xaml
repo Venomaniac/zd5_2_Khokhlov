@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://xamarin.com/schemas/2014/forms"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="CreditCalcApp.CreditCalculatorPage">
+    <ContentPage.Resources>
+        <StyleSheet Source="/mystyles.css" />
+    </ContentPage.Resources>
+    <ScrollView>
+        <StackLayout Padding="20" Spacing="15">
+            <Label x:Name="GreetingLabel" StyleClass="accent" IsVisible="False" />
+            <Frame CornerRadius="8" HasShadow="False" Padding="15">
+                <StackLayout Spacing="10">
+                    <Label Text="Сумма кредита:" />
+                    <Entry x:Name="AmountEntry" Placeholder="Введите сумму" Keyboard="Numeric" TextChanged="OnInputChanged" />
+                    <Label Text="Срок (месяцев):" />
+                    <Entry x:Name="TermEntry" Placeholder="Введите срок" Keyboard="Numeric" TextChanged="OnInputChanged" />
+                    <Label Text="Вид платежа:" />
+                    <Picker x:Name="PaymentTypePicker" StyleClass="picker-accent" SelectedIndexChanged="OnInputChanged">
+                        <Picker.Items>
+                            <x:String>Аннуитетный</x:String>
+                            <x:String>Дифференцированный</x:String>
+                            <x:String>Шаровый платеж</x:String>
+                        </Picker.Items>
+                    </Picker>
+                </StackLayout>
+            </Frame>
+            <Frame CornerRadius="8" HasShadow="False" Padding="15">
+                <StackLayout Spacing="5">
+                    <Label Text="Процентная ставка:" />
+                    <Slider x:Name="RateSlider" MinimumTrackColor="#E63977" MaximumTrackColor="#F0C9D6" ThumbColor="#E63977" ValueChanged="OnInputChanged" />
+                    <Label x:Name="RateLabel" Text="5%" StyleClass="centered" />
+                </StackLayout>
+            </Frame>
+            <Frame CornerRadius="8" HasShadow="False" Padding="15">
+                <StackLayout Spacing="10">
+                    <Label x:Name="MonthlyPaymentLabel" Text="Ежемесячный платеж: ...." />
+                    <Label x:Name="TotalLabel" Text="Общая сумма: ...." />
+                    <Label x:Name="OverpaymentLabel" Text="Переплата: ...." />
+                </StackLayout>
+            </Frame>
+            <Button Text="Виды кредита" StyleClass="btn-coral" Clicked="OnCreditTypesClicked" />
+        </StackLayout>
+    </ScrollView>
+</ContentPage>
